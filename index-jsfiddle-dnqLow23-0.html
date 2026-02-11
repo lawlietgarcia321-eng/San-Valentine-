@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuestras canciones ❤️</title>
+
+  <style>
+    .corazon {
+  position: fixed;
+  bottom: 0;
+  font-size: 22px;
+  animation: subir 3s linear forwards;
+}
+
+@keyframes subir {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-500px);
+    opacity: 0;
+  }
+}
+.corazon {
+  position: fixed;
+  bottom: 0;
+  font-size: 22px;
+  animation: subir 3s linear forwards;
+}
+
+@keyframes subir {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-500px);
+    opacity: 0;
+  }
+}
+.corazon {
+  position: fixed;
+  font-size: 24px;
+  animation: caer 3s linear forwards;
+}
+
+@keyframes caer {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      max-width: 500px;
+      width: 90%;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    .song {
+      margin: 10px 0;
+    }
+
+    button {
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    button:hover {
+      background: #e63956;
+    }
+
+    .letra {
+      margin-top: 5px;
+      font-style: italic;
+      color: #444;
+      display: none;
+    }
+  </style>
+
+  
+</head>
+<body>
+  <div class="card">
+    <h1>Esto es unica y exclusivamente para ti, el amor de todas mis vidas Susan Belen Garcia Luna 💗​</h1>
+
+    <div class="song">
+  <strong>Como empezo</strong><br>
+
+  <a href="https://www.youtube.com/watch?v=d5gf9dXbPi0" target="_blank">
+    todo nuestro amor
+  </a>
+  <br>
+
+  <button onclick="toggle('l1')">Ver letra</button>
+  <div id="l1" class="letra">Esta historia tal vez ya conozcas, ya que todo empezo con un (puedo trabajar contigo?)
+conforme fuimos conociendonos decidimos que 
+(if you go, i´m goin´ too)
+crei que seria algo dificil ya que estabas algo cerrada con (please don´t seave me)pero estoy feliz ahora porque
+(we should stick together)
+ante la distancia nos enfrentamos a varias dudas, sobre todo la de
+(migth not be forever)
+al final mandamos a todos alv y nos prometimos
+(I'll love you 'til the day that I die)</div>
+</div>
+
+
+    <div class="song">
+  <strong>Etapa</strong><br>
+
+  <a href="https://www.youtube.com/watch?v=uMY71QLyQgI" target="_blank">
+    del enamoramiento
+  </a>
+  <br>
+
+  <button onclick="toggle('l2')">Ver letra</button>
+  <div id="l2" class="letra">(Te vi sin que me vieras) bueno en realidad fue al reves jaksjaksj, me has cautivado tanto que realmente eres la unica con la que quiero pasar toda mi vida y miles de ellas, es por eso que (si vivo cien años, cien años pienso en ti) porque tu no eres algo del momento, eres algo eterno, no importa lo que pase o lo que pasara, todo lo malo se va cuando estoy contigo(toda mi amargura se ahogo dentro de mi) (y sin embargo sigues unida a mi existenica), tenemos un lazo tan fuerte que siento que es imposible de romper "</div>
+</div>
+
+
+    <div class="song">
+  <strong>dificultades</strong><br>
+
+  <a href="https://www.youtube.com/watch?v=2WbApbajsUc" target="_blank">
+    o problemas?
+  </a>
+  <br>
+
+  <button onclick="toggle('l3')">Ver letra</button>
+  <div id="l3" class="letra">Ante los problemas convencionales de pareja a veces pensamos (puede que si, que nada de esto merezca la pena, que los pasados dias fueran malos de veras), nosotros siempre preferimos afrontarlo que evitarlo (y que si estamos juntos nada de esto ya importa) puede que no vernos sea nuestro mayor problema pero (me has hecho ver que la distancia es mas corta)
+      
+</div>
+<div class="song">
+  <strong>Ahora</strong><br>
+
+  <a href="https://www.youtube.com/watch?v=yc8YRJPxTYE" target="_blank">
+    vamos por mas
+  </a>
+  <br>
+
+  <button onclick="toggle('l4')">Ver letra</button>
+  <div id="l4" class="letra">Some day, when I'm awfully low,
+When the world is cold,
+I will feel a glow just thinking of you,
+And the way you look tonight.
+Yes you're lovely, with your smile so warm
+And your cheeks so soft,
+There is nothing for me but to love you,
+And the way you look tonight.
+With each word your tenderness grows,
+Tearing my fear apart,
+And that laugh that wrinkles your nose,
+It touches my foolish heart.
+Lovely, Never, ever change.
+Keep that breathless charm.
+Won't you please arrange it?
+Cause I love you, Just the way you look tonight.
+Just the way you look to-night.
+  </div>
+</div>
+
+
+<hr style="margin:20px 0;">
+
+<h2>Un último mensaje para ti</h2>
+<button onclick="mensajeFinal()">Haz clic aquí ❤️</button>
+
+<p id="final" class="letra" style="display:none;">
+  Gracias por todos los momentos que hemos vivido juntos.<br>
+  Incluso a la distancia, eres mi lugar favorito.<br>
+  Vamos por muchos más años juntos.<br>
+  Te amo muchísimo.
+</p>
+
+</div>
+
+  <script>
+    function crearCorazones(cantidad) {
+  for (let i = 0; i < cantidad; i++) {
+    const corazon = document.createElement("div");
+    corazon.className = "corazon";
+    corazon.innerText = "❤️";
+    corazon.style.left = Math.random() * window.innerWidth + "px";
+    corazon.style.fontSize = (20 + Math.random() * 20) + "px"; // tamaños distintos
+    document.body.appendChild(corazon);
+    
+    // quitarlo después de la animación
+    setTimeout(() => corazon.remove(), 3000);
+  }
+}
+
+// Corazones al cargar la página
+crearCorazones(15);
+
+function mensajeFinal() {
+  document.getElementById("final").style.display = "block";
+  crearCorazones(15);
+}for (let i = 0; i < 15; i++) {
+    const corazon = document.createElement("div");
+    corazon.className = "corazon";
+    corazon.innerText = "❤️";
+    corazon.style.left = Math.random() * window.innerWidth + "px";
+    document.body.appendChild(corazon);
+
+    setTimeout(() => corazon.remove(), 3000);
+  }
+}
+
+function toggle(id) {
+  var elemento = document.getElementById(id);
+
+  if (elemento.style.display === "none" || elemento.style.display === "") {
+    elemento.style.display = "block";
+  } else {
+    elemento.style.display = "none";
+  }
+}
+
+function mensajeFinal() {
+  var final = document.getElementById("final");
+  final.style.display = "block";
+}
+
+function mensajeFinal() {
+  document.getElementById("final").style.display = "block";
+
+  for (let i = 0; i < 15; i++) {
+    const corazon = document.createElement("div");
+    corazon.className = "corazon";
+    corazon.innerText = "❤️";
+    corazon.style.left = Math.random() * window.innerWidth + "px";
+    document.body.appendChild(corazon);
+
+    setTimeout(() => corazon.remove(), 3000);
+  }
+}
+
+<script>
+function toggle(id) {
+  var elemento = document.getElementById(id);
+
+  if (elemento.style.display === "none" || elemento.style.display === "") {
+    elemento.style.display = "block";
+  } else {
+    elemento.style.display = "none";
+  }
+}
+  </script>
+</body>
+</html>
